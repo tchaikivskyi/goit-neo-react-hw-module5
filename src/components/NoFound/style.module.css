@@ -1,0 +1,17 @@
+.content {
+  text-align: center;
+}
+
+.text {
+  font-size: 20px;
+  color: brown;
+  margin-bottom: 20px;
+}
+
+.button {
+  display: inline-block;
+  background-color: blue;
+  color: #fff;
+  padding: 7px 15px;
+  border-radius: 3px;
+}

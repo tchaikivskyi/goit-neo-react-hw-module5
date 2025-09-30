@@ -1,0 +1,24 @@
+.header {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.nav {
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.link {
+  font-weight: 600;
+  font-size: 18px;
+  color: #333;
+  transition: color 0.3s ease;
+}
+
+.link:not(:last-child) {
+  margin-right: 16px;
+}
+
+.link:hover,
+.active {
+  color: #0f6dfa;
+}

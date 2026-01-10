@@ -18,7 +18,7 @@ export const fetchTrending = async () => {
   return resp.data.results;
 };
 
-export const searchMovies = async (query: string, page = 1) => {
+export const searchMovies = async (query, page = 1) => {
   const resp = await client.get("/search/movie", {
     params: {
       query,
@@ -30,17 +30,17 @@ export const searchMovies = async (query: string, page = 1) => {
   return resp.data;
 };
 
-export const fetchMovieDetails = async (movieId: string) => {
+export const fetchMovieDetails = async (movieId) => {
   const resp = await client.get(`/movie/${movieId}`);
   return resp.data;
 };
 
-export const fetchMovieCredits = async (movieId: string) => {
+export const fetchMovieCredits = async (movieId) => {
   const resp = await client.get(`/movie/${movieId}/credits`);
   return resp.data;
 };
 
-export const fetchMovieReviews = async (movieId: string) => {
+export const fetchMovieReviews = async (movieId) => {
   const resp = await client.get(`/movie/${movieId}/reviews`);
   return resp.data;
 };
